@@ -1,0 +1,15 @@
+First Create AWS IAM user
+<<>>
+Download AWS Toolkit from the VS Code Extensions
+<<Resources>>
+#Terraform AWS Provider: https://registry.terraform.io/providers/hashicorp/aws/latest/docs
+#Terraform S3 Bucket Resource: https://registry.terraform.io/providers/hashicorp/aws/latest/docs/resources/s3_bucket
+#Terraform S3 Object: https://registry.terraform.io/providers/hashicorp/aws/latest/docs/resources/s3_object
+#Terraform For Each: https://developer.hashicorp.com/terraform/language/meta-arguments/for_each
+#Terraform EC2 Instance: https://registry.terraform.io/providers/hashicorp/aws/latest/docs/resources/instance
+#Terraform EC2 Instance Arguments: https://registry.terraform.io/providers/hashicorp/aws/latest/docs/resources/instance#argument-reference
+#Terraform EC2 Security Group: https://registry.terraform.io/providers/hashicorp/aws/latest/docs/resources/security_group
+#Terraform Depends-On Argument: https://developer.hashicorp.com/terraform/language/meta-arguments/depends_on
+<<>>
+Manual Creation of Key pair setting name 
+then creating EC2 Instance aslo we have to create and set a New security group
